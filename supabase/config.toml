@@ -1,0 +1,9 @@
+project_id = "wlvlpjpehwwvqrrcjlie"
+
+[functions]
+
+  [functions.fetch-medicine-data]
+  verify_jwt = false
+
+  [functions.seed-medicine-catalog]
+  verify_jwt = false

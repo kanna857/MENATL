@@ -1,0 +1,152 @@
+
+export const foodNutritionDB: Record<
+  string,
+  { calories: number; protein: number; carbs: number; fat: number }
+> = {
+  // Fruits (expanded)
+  apple: { calories: 52, protein: 0.3, carbs: 14, fat: 0.2 },
+  banana: { calories: 89, protein: 1.1, carbs: 23, fat: 0.3 },
+  orange: { calories: 47, protein: 0.9, carbs: 12, fat: 0.1 },
+  mango: { calories: 60, protein: 0.8, carbs: 15, fat: 0.4 },
+  watermelon: { calories: 30, protein: 0.6, carbs: 8, fat: 0.2 },
+  strawberry: { calories: 32, protein: 0.7, carbs: 7.7, fat: 0.3 },
+  grapes: { calories: 69, protein: 0.7, carbs: 18, fat: 0.2 },
+  lemon: { calories: 29, protein: 1.1, carbs: 9, fat: 0.3 },
+  avocado: { calories: 160, protein: 2, carbs: 9, fat: 15 },
+  blueberry: { calories: 57, protein: 0.7, carbs: 14, fat: 0.3 },
+  pineapple: { calories: 50, protein: 0.5, carbs: 13, fat: 0.1 },
+  pear: { calories: 57, protein: 0.4, carbs: 15, fat: 0.1 },
+  cherry: { calories: 50, protein: 1, carbs: 12, fat: 0.3 },
+  peach: { calories: 39, protein: 0.9, carbs: 10, fat: 0.3 },
+  plum: { calories: 46, protein: 0.7, carbs: 11, fat: 0.3 },
+  kiwi: { calories: 61, protein: 1.1, carbs: 15, fat: 0.5 },
+  pomegranate: { calories: 83, protein: 1.7, carbs: 19, fat: 1.2 },
+  papaya: { calories: 43, protein: 0.5, carbs: 11, fat: 0.3 },
+  coconut: { calories: 354, protein: 3.3, carbs: 15, fat: 33 },
+  fig: { calories: 74, protein: 0.8, carbs: 19, fat: 0.3 },
+  dates: { calories: 20, protein: 0.2, carbs: 5.3, fat: 0.03 },
+  cantaloupe: { calories: 34, protein: 0.8, carbs: 8, fat: 0.2 },
+  honeydew: { calories: 36, protein: 0.5, carbs: 9, fat: 0.1 },
+  grapefruit: { calories: 42, protein: 0.8, carbs: 11, fat: 0.1 },
+  cranberry: { calories: 46, protein: 0.5, carbs: 12, fat: 0.1 },
+  raspberry: { calories: 53, protein: 1.2, carbs: 12, fat: 0.7 },
+  blackberry: { calories: 43, protein: 1.4, carbs: 10, fat: 0.5 },
+  
+  // Vegetables (expanded)
+  carrot: { calories: 41, protein: 0.9, carbs: 10, fat: 0.2 },
+  broccoli: { calories: 34, protein: 2.8, carbs: 6.6, fat: 0.4 },
+  spinach: { calories: 23, protein: 2.9, carbs: 3.6, fat: 0.4 },
+  lettuce: { calories: 15, protein: 1.4, carbs: 2.9, fat: 0.2 },
+  potato: { calories: 77, protein: 2, carbs: 17, fat: 0.1 },
+  tomato: { calories: 18, protein: 0.9, carbs: 3.9, fat: 0.2 },
+  onion: { calories: 40, protein: 1.1, carbs: 9, fat: 0.1 },
+  cucumber: { calories: 16, protein: 0.7, carbs: 3.6, fat: 0.1 },
+  eggplant: { calories: 25, protein: 1, carbs: 6, fat: 0.2 },
+  pepper: { calories: 20, protein: 0.9, carbs: 4.6, fat: 0.2 },
+  corn: { calories: 96, protein: 3.4, carbs: 21, fat: 1.5 },
+  cabbage: { calories: 25, protein: 1.3, carbs: 6, fat: 0.1 },
+  cauliflower: { calories: 25, protein: 1.9, carbs: 5, fat: 0.3 },
+  zucchini: { calories: 17, protein: 1.2, carbs: 3.1, fat: 0.3 },
+  mushroom: { calories: 22, protein: 3.1, carbs: 3.3, fat: 0.3 },
+  celery: { calories: 16, protein: 0.7, carbs: 3, fat: 0.2 },
+  radish: { calories: 16, protein: 0.7, carbs: 2, fat: 0.1 },
+  beetroot: { calories: 43, protein: 1.6, carbs: 10, fat: 0.2 },
+  asparagus: { calories: 20, protein: 2.2, carbs: 3.9, fat: 0.1 },
+  green_beans: { calories: 31, protein: 1.8, carbs: 7, fat: 0.2 },
+  sweet_potato: { calories: 86, protein: 1.6, carbs: 20, fat: 0.1 },
+  pumpkin: { calories: 26, protein: 1, carbs: 6.5, fat: 0.1 },
+  squash: { calories: 16, protein: 1.2, carbs: 3.4, fat: 0.2 },
+  kale: { calories: 49, protein: 4.3, carbs: 9, fat: 0.9 },
+  arugula: { calories: 25, protein: 2.6, carbs: 3.7, fat: 0.7 },
+  chard: { calories: 19, protein: 1.8, carbs: 3.7, fat: 0.2 },
+  turnip: { calories: 28, protein: 0.9, carbs: 6.4, fat: 0.1 },
+  parsnip: { calories: 75, protein: 1.2, carbs: 18, fat: 0.3 },
+  leek: { calories: 61, protein: 1.5, carbs: 14, fat: 0.3 },
+  fennel: { calories: 31, protein: 1.2, carbs: 7.3, fat: 0.2 },
+  
+  // Leafy greens
+  greens: { calories: 20, protein: 2, carbs: 4, fat: 0.3 },
+  
+  // Generic categories
+  fruit: { calories: 50, protein: 0.8, carbs: 12, fat: 0.2 },
+  
+  // Fast food / Western
+  pizza: { calories: 266, protein: 11, carbs: 33, fat: 10 },
+  burger: { calories: 295, protein: 17, carbs: 30, fat: 11 },
+  hamburger: { calories: 295, protein: 17, carbs: 30, fat: 11 },
+  cheeseburger: { calories: 320, protein: 19, carbs: 32, fat: 13 },
+  salad: { calories: 60, protein: 2, carbs: 11, fat: 1 },
+  fries: { calories: 312, protein: 3.4, carbs: 41, fat: 15 },
+  chips: { calories: 152, protein: 2, carbs: 15, fat: 10 },
+  sushi: { calories: 130, protein: 3, carbs: 28, fat: 0.3 },
+  sandwich: { calories: 250, protein: 12, carbs: 33, fat: 8 },
+  pasta: { calories: 131, protein: 5, carbs: 25, fat: 1.1 },
+  spaghetti: { calories: 131, protein: 5, carbs: 25, fat: 1.1 },
+  noodle: { calories: 138, protein: 4, carbs: 25, fat: 2 },
+  steak: { calories: 271, protein: 25, carbs: 0, fat: 19 },
+  beef: { calories: 250, protein: 26, carbs: 0, fat: 15 },
+  chicken: { calories: 239, protein: 27, carbs: 0, fat: 14 },
+  poultry: { calories: 239, protein: 27, carbs: 0, fat: 14 },
+  egg: { calories: 68, protein: 5.5, carbs: 0.6, fat: 4.8 },
+  omelet: { calories: 181, protein: 11, carbs: 2, fat: 13 },
+  omelette: { calories: 181, protein: 11, carbs: 2, fat: 13 },
+  hotdog: { calories: 151, protein: 5, carbs: 2, fat: 13 },
+  cheese: { calories: 113, protein: 7, carbs: 0.4, fat: 9.3 },
+  bread: { calories: 80, protein: 2.7, carbs: 15, fat: 1 },
+  toast: { calories: 80, protein: 2.7, carbs: 15, fat: 1 },
+  bun: { calories: 120, protein: 4, carbs: 22, fat: 2 },
+  wrap: { calories: 160, protein: 5, carbs: 25, fat: 3 },
+  
+  // Popular global dishes
+  curry: { calories: 174, protein: 8, carbs: 18, fat: 8 },
+  ramen: { calories: 436, protein: 9, carbs: 60, fat: 17 },
+  dumpling: { calories: 45, protein: 1.5, carbs: 5.7, fat: 1.7 },
+  biryani: { calories: 247, protein: 5, carbs: 43, fat: 5 },
+  falafel: { calories: 57, protein: 2.3, carbs: 5.4, fat: 3 },
+  hummus: { calories: 27, protein: 1.2, carbs: 2.1, fat: 1.6 },
+  shawarma: { calories: 205, protein: 15, carbs: 6, fat: 13 },
+  dosa: { calories: 133, protein: 2.5, carbs: 21, fat: 3.7 },
+  
+  // Legumes & grains
+  beans: { calories: 127, protein: 8.7, carbs: 22, fat: 0.5 },
+  lentil: { calories: 116, protein: 9, carbs: 20, fat: 0.4 },
+  rice: { calories: 130, protein: 2.7, carbs: 28, fat: 0.3 },
+  grain: { calories: 130, protein: 2.7, carbs: 28, fat: 0.3 },
+  oats: { calories: 68, protein: 2.4, carbs: 12, fat: 1.4 },
+  
+  // Dairy
+  yogurt: { calories: 59, protein: 10, carbs: 3.6, fat: 0.4 },
+  milk: { calories: 42, protein: 3.4, carbs: 5, fat: 1 },
+  butter: { calories: 717, protein: 0.9, carbs: 0.1, fat: 81 },
+  
+  // Nuts
+  almond: { calories: 575, protein: 21, carbs: 22, fat: 49 },
+  cashew: { calories: 553, protein: 18, carbs: 30, fat: 44 },
+  walnut: { calories: 654, protein: 15, carbs: 14, fat: 65 },
+  peanut: { calories: 567, protein: 26, carbs: 16, fat: 49 },
+  pistachio: { calories: 562, protein: 20, carbs: 28, fat: 45 },
+  
+  // Seafood
+  salmon: { calories: 208, protein: 20, carbs: 0, fat: 13 },
+  tuna: { calories: 132, protein: 28, carbs: 0, fat: 1 },
+  shrimp: { calories: 99, protein: 24, carbs: 0.2, fat: 0.3 },
+  crab: { calories: 97, protein: 19, carbs: 0, fat: 1.5 },
+  fish: { calories: 150, protein: 22, carbs: 0, fat: 6 },
+  
+  // Sweets & desserts
+  cake: { calories: 257, protein: 3.5, carbs: 38, fat: 10 },
+  dessert: { calories: 200, protein: 3, carbs: 30, fat: 8 },
+  donut: { calories: 452, protein: 4.9, carbs: 51, fat: 25 },
+  croissant: { calories: 406, protein: 8, carbs: 45, fat: 21 },
+  chocolate: { calories: 546, protein: 4.9, carbs: 61, fat: 31 },
+  cookie: { calories: 160, protein: 2, carbs: 22, fat: 7 },
+  biscuit: { calories: 160, protein: 2, carbs: 22, fat: 7 },
+  icecream: { calories: 207, protein: 3.5, carbs: 24, fat: 11 },
+  
+  // Misc
+  soup: { calories: 61, protein: 2.2, carbs: 12, fat: 0.9 },
+  broth: { calories: 15, protein: 1.5, carbs: 1, fat: 0.5 },
+  pancake: { calories: 227, protein: 6, carbs: 28, fat: 10 },
+  waffle: { calories: 291, protein: 6, carbs: 31, fat: 16 },
+  sausage: { calories: 301, protein: 12, carbs: 1, fat: 28 }
+};
